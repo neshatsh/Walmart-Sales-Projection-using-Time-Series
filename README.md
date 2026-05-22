@@ -14,8 +14,8 @@
 | **Period** | February 2010 – November 2012 |
 | **Target** | Weekly sales per Store-Department |
 | **Metric** | WMAE — Weighted MAE (holiday weeks weighted **5×**) |
-| **Best Model** | LightGBM (WMAE: ~245) — outperforms SARIMAX and Prophet |
-| **Stack** | Python · pandas · scikit-learn · XGBoost · LightGBM · Prophet · statsmodels |
+| **Best Model** | LightGBM (WMAE: ~245) — outperforms SARIMAX and Prophet and XGBoost |
+| **Stack** | Python · pandas · scikit-learn · XGBoost · LightGBM · Prophet · SARIMAX · statsmodels |
 
 ---
 
